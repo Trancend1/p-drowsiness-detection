@@ -1,0 +1,13 @@
+train: F:\TR_AI_AST\drowsiness_dataset\train\images
+val: F:\TR_AI_AST\drowsiness_dataset\valid\images
+test: F:\TR_AI_AST\drowsiness_dataset\test\images
+
+nc: 3
+names: ['Neutral', 'Yawn', 'Drowsiness']
+
+roboflow:
+  workspace: 2226346413-qq-com
+  project: moredrowsiness
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/2226346413-qq-com/moredrowsiness/dataset/3
